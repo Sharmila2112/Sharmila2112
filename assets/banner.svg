@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Sharmila Abdulrazak, AI/ML Engineer, Generative AI and LLM Applications">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F19"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C9CFF"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1F2937" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#7C9CFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#7C9CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="300" rx="16" fill="url(#glow)"/>
+
+  <!-- subtle network motif -->
+  <g stroke="#334155" stroke-width="1.2" fill="none" opacity="0.9">
+    <path d="M900 90 L980 140 L1060 100 M980 140 L1000 220 L1090 200 M900 90 L930 190 L1000 220"/>
+  </g>
+  <g fill="#5EEAD4">
+    <circle cx="900" cy="90" r="4"/><circle cx="980" cy="140" r="5"/><circle cx="1060" cy="100" r="4"/>
+    <circle cx="930" cy="190" r="3.5"/><circle cx="1000" cy="220" r="4.5"/><circle cx="1090" cy="200" r="3.5"/>
+  </g>
+
+  <text x="64" y="132" fill="#F9FAFB" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">Sharmila Abdulrazak</text>
+  <rect x="64" y="154" width="96" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="200" fill="#CBD5E1" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="500">AI/ML Engineer · Generative AI · LLM Applications</text>
+  <text x="64" y="240" fill="#64748B" font-family="Consolas, Menlo, monospace" font-size="18">RAG · AI agents · computer vision · Python backends</text>
+</svg>
