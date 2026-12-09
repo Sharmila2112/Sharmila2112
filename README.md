@@ -24,7 +24,7 @@
 
 ### About me
 
-- 🎓 **B.Tech in Artificial Intelligence**, SNS College of Engineering (2026)
+- 🎓 **B.Tech in Artificial Intelligence & Data Science**, SNS College of Engineering (2026)
 - 🧪 **AI Quality Analyst at Turing**: evaluating AI outputs for quality, instruction-following and personalisation
 - 🧠 **LLM training and evaluation** through Handshake AI
 - ⚙️ I build end-to-end: document ingestion → retrieval → generation, and LLM extraction → deterministic validation → database → email
@@ -59,6 +59,8 @@ RAG over research PDFs, with answers grounded in the text and **cited by page**.
 | **[AI Task Manager](https://github.com/Sharmila2112/ai-task-manager)** | Multi-user Flask app where a Gemini assistant turns plain English into tasks using **schema-constrained JSON** | Flask · SQLAlchemy · PostgreSQL · Gemini · pytest |
 | **[Notes to Action](https://github.com/Sharmila2112/Notes-to-Action)** | Meeting notes → owned, prioritised tasks with retries, a JSON-repair fallback and replayable run history | TypeScript · Express · PostgreSQL · OpenAPI · React · Playwright |
 | **[n8n AI Research Agent](https://github.com/Sharmila2112/n8n-ai-research-agent)** | Tool-using agent that searches the live web through MCP and emails a cited Word report | n8n · OpenAI · Tavily MCP · Gmail |
+| **[Google Sheets Task Agent](https://github.com/Sharmila2112/n8n-data-analyst-agent)** | Chat agent that reads and updates a Google Sheets task tracker through tool calls and flags overdue work | n8n · OpenAI · Google Sheets |
+| **[Real-Time Object Detection](https://github.com/Sharmila2112/Object-detection-using-yolo)** | Detects 80 COCO classes from webcam or video with YOLOv3-tiny on OpenCV DNN, with NMS and a tested CLI | YOLO · OpenCV · Python |
 
 ---
 
@@ -115,6 +117,12 @@ Evaluating AI model outputs for quality, instruction-following and personalisati
 
 **LLM Training and Evaluation, Handshake AI**<br>
 Training and evaluation work on large language model outputs.
+
+**AI & Robotics Intern, Yoi Robotics Laboratory** · Aug – Dec 2024<br>
+Vision-based navigation and obstacle detection with Python and OpenCV; embedded AI deployment and sensor data processing.
+
+**Electronics & Testing Intern, Scanners Electro Lab** · Jun – Jul 2023<br>
+Circuit testing, hardware calibration and QA for sensor modules.
 
 ---
 
